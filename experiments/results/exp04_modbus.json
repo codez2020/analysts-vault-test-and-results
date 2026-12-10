@@ -1,0 +1,26 @@
+{
+  "experiment": "exp04_modbus",
+  "dataset": "180 generated flows",
+  "dataset_provenance": "SYNTHETIC Modbus flows: benign SCADA historian polling and engineer setpoint writes vs enumeration sweep and setpoint tamper. No industrial device contacted.",
+  "n_samples": 180,
+  "metrics": {
+    "tp": 80,
+    "fp": 60,
+    "fn": 0,
+    "tn": 40,
+    "precision": 0.5714,
+    "recall": 1.0,
+    "f1": 0.7272,
+    "fpr": 0.6,
+    "accuracy": 0.6667
+  },
+  "notes": "the historian-polling false positive is the classic OT detection problem",
+  "extra": {
+    "mcc": 0.4781,
+    "missed_by_type": {},
+    "fp_by_type": {
+      "historian_polling": 60
+    }
+  },
+  "generated_at": "2026-12-10T00:36:49Z"
+}

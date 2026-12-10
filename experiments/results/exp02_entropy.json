@@ -1,0 +1,194 @@
+{
+  "experiment": "exp02_entropy_real",
+  "dataset": "600 real host files: 300 texty + 300 packed",
+  "dataset_provenance": "REAL DATA: files already present on this host; AES-256-CBC performed by the system openssl binary. No synthetic file content. Corpus is text + system files; video, disk images and pre-encrypted backups were NOT sampled.",
+  "n_samples": 600,
+  "metrics": {
+    "plaintext_all": {
+      "n": 600,
+      "min": 3.4585,
+      "p05": 4.4246,
+      "p25": 4.6692,
+      "median": 7.6975,
+      "p75": 7.9534,
+      "p95": 7.9824,
+      "max": 7.9942,
+      "mean": 6.3141
+    },
+    "plaintext_texty": {
+      "n": 300,
+      "min": 3.4585,
+      "p05": 4.2873,
+      "p25": 4.5504,
+      "median": 4.6692,
+      "p75": 4.8139,
+      "p95": 5.1704,
+      "max": 5.6778,
+      "mean": 4.6864
+    },
+    "plaintext_packed": {
+      "n": 300,
+      "min": 7.6975,
+      "p05": 7.8473,
+      "p25": 7.9257,
+      "median": 7.9534,
+      "p75": 7.9723,
+      "p95": 7.9868,
+      "max": 7.9942,
+      "mean": 7.9417
+    },
+    "xor_ciphertext": {
+      "n": 600,
+      "min": 7.9493,
+      "p05": 7.9611,
+      "p25": 7.9771,
+      "median": 7.9888,
+      "p75": 7.9948,
+      "p95": 7.9982,
+      "max": 7.9992,
+      "mean": 7.9849
+    },
+    "aes256cbc_ciphertext": {
+      "n": 600,
+      "min": 7.9487,
+      "p05": 7.9603,
+      "p25": 7.9768,
+      "median": 7.9888,
+      "p75": 7.9948,
+      "p95": 7.9983,
+      "max": 7.9991,
+      "mean": 7.9848
+    },
+    "separability": {
+      "6.0": {
+        "fp_texty": 0.0,
+        "fp_packed": 1.0,
+        "fpr_all_benign": 0.5,
+        "tpr_ciphertext": 1.0
+      },
+      "6.5": {
+        "fp_texty": 0.0,
+        "fp_packed": 1.0,
+        "fpr_all_benign": 0.5,
+        "tpr_ciphertext": 1.0
+      },
+      "7.0": {
+        "fp_texty": 0.0,
+        "fp_packed": 1.0,
+        "fpr_all_benign": 0.5,
+        "tpr_ciphertext": 1.0
+      },
+      "7.5": {
+        "fp_texty": 0.0,
+        "fp_packed": 1.0,
+        "fpr_all_benign": 0.5,
+        "tpr_ciphertext": 1.0
+      },
+      "7.8": {
+        "fp_texty": 0.0,
+        "fp_packed": 0.9767,
+        "fpr_all_benign": 0.4883,
+        "tpr_ciphertext": 1.0
+      },
+      "7.9": {
+        "fp_texty": 0.0,
+        "fp_packed": 0.8967,
+        "fpr_all_benign": 0.4483,
+        "tpr_ciphertext": 1.0
+      }
+    },
+    "packed_above_7.5": 1.0,
+    "texty_above_7.5": 0.0,
+    "progressive_encryption": [
+      {
+        "fraction_encrypted": 0.001,
+        "mean_entropy": 4.6026,
+        "frac_above_7.5": 0.0
+      },
+      {
+        "fraction_encrypted": 0.01,
+        "mean_entropy": 4.6548,
+        "frac_above_7.5": 0.0
+      },
+      {
+        "fraction_encrypted": 0.05,
+        "mean_entropy": 4.9297,
+        "frac_above_7.5": 0.0
+      },
+      {
+        "fraction_encrypted": 0.1,
+        "mean_entropy": 5.2337,
+        "frac_above_7.5": 0.0
+      },
+      {
+        "fraction_encrypted": 0.25,
+        "mean_entropy": 5.9909,
+        "frac_above_7.5": 0.0
+      },
+      {
+        "fraction_encrypted": 0.5,
+        "mean_entropy": 6.9617,
+        "frac_above_7.5": 0.0
+      },
+      {
+        "fraction_encrypted": 0.75,
+        "mean_entropy": 7.6534,
+        "frac_above_7.5": 1.0
+      },
+      {
+        "fraction_encrypted": 1.0,
+        "mean_entropy": 7.9775,
+        "frac_above_7.5": 1.0
+      }
+    ]
+  },
+  "notes": "entropy separates cleanly on this corpus (0% FPR / 100% TPR), but an entropy-only control cannot fire until a file is substantially encrypted",
+  "extra": {
+    "n_texty": 300,
+    "n_packed": 300,
+    "first_detect_fraction": 0.75,
+    "sample_files": [
+      "/usr/bin/mesa-overlay-control.py",
+      "/usr/share/doc/adduser/examples/adduser.local.conf",
+      "/usr/share/doc/docbook-xsl/examples/foo.1.example_manpage.xml",
+      "/usr/share/doc/dpkg/spec/rootless-builds.txt",
+      "/usr/share/doc/dpkg/spec/triggers.txt",
+      "/usr/share/doc/exim4-base/examples/example.conf",
+      "/usr/share/doc/git/RelNotes/1.5.0.txt",
+      "/usr/share/doc/git/RelNotes/1.5.1.txt",
+      "/usr/share/doc/git/RelNotes/1.5.2.txt",
+      "/usr/share/doc/git/RelNotes/1.5.3.txt",
+      "/usr/share/doc/git/RelNotes/1.5.4.txt",
+      "/usr/share/doc/git/RelNotes/1.5.5.txt",
+      "/usr/share/doc/git/RelNotes/1.6.0.3.txt",
+      "/usr/share/doc/git/RelNotes/1.6.0.txt",
+      "/usr/share/doc/git/RelNotes/1.6.1.txt",
+      "/usr/share/doc/git/RelNotes/1.6.2.txt",
+      "/usr/share/doc/git/RelNotes/1.6.3.txt",
+      "/usr/share/doc/git/RelNotes/1.6.4.txt",
+      "/usr/share/doc/git/RelNotes/1.6.5.txt",
+      "/usr/share/doc/git/RelNotes/1.6.6.txt",
+      "/usr/share/doc/git/RelNotes/1.7.0.txt",
+      "/usr/share/doc/git/RelNotes/1.7.10.txt",
+      "/usr/share/doc/git/RelNotes/1.7.11.txt",
+      "/usr/share/doc/git/RelNotes/1.7.12.1.txt",
+      "/usr/share/doc/git/RelNotes/1.7.12.txt",
+      "/usr/share/doc/git/RelNotes/1.7.2.txt",
+      "/usr/share/doc/git/RelNotes/1.7.4.txt",
+      "/usr/share/doc/git/RelNotes/1.7.5.txt",
+      "/usr/share/doc/git/RelNotes/1.7.6.txt",
+      "/usr/share/doc/git/RelNotes/1.7.7.txt",
+      "/usr/share/doc/git/RelNotes/1.7.8.txt",
+      "/usr/share/doc/git/RelNotes/1.7.9.txt",
+      "/usr/share/doc/git/RelNotes/1.8.0.txt",
+      "/usr/share/doc/git/RelNotes/1.8.1.txt",
+      "/usr/share/doc/git/RelNotes/1.8.2.1.txt",
+      "/usr/share/doc/git/RelNotes/1.8.2.txt",
+      "/usr/share/doc/git/RelNotes/1.8.3.txt",
+      "/usr/share/doc/git/RelNotes/1.8.4.txt",
+      "/usr/share/doc/git/RelNotes/1.8.5.txt",
+      "/usr/share/doc/git/RelNotes/1.9.0.txt"
+    ]
+  },
+  "generated_at": "2026-12-10T00:35:54Z"
+}

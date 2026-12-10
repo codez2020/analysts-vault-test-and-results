@@ -1,0 +1,99 @@
+{
+  "experiment": "exp05_hndl",
+  "dataset": "7 data classes x 4 CRQC horizons",
+  "dataset_provenance": "SYNTHETIC policy inputs, combined with the REAL capability measurement from run A.",
+  "n_samples": 7,
+  "metrics": {
+    "n_exposed_at_15y": 4
+  },
+  "notes": "scenarios are policy assumptions; capability facts are measured",
+  "extra": {
+    "rows": [
+      {
+        "data_class": "national-security design documents",
+        "t_confidentiality_y": 30,
+        "t_migration_y": 5,
+        "collected": true,
+        "already_archived": true,
+        "hndl_exposed": true,
+        "priority_score": 100,
+        "exposed_at_crqc_5y": true,
+        "exposed_at_crqc_10y": true,
+        "exposed_at_crqc_20y": true
+      },
+      {
+        "data_class": "medical / genomic PHI",
+        "t_confidentiality_y": 15,
+        "t_migration_y": 4,
+        "collected": true,
+        "already_archived": true,
+        "hndl_exposed": true,
+        "priority_score": 88,
+        "exposed_at_crqc_5y": true,
+        "exposed_at_crqc_10y": true,
+        "exposed_at_crqc_20y": false
+      },
+      {
+        "data_class": "proprietary source code",
+        "t_confidentiality_y": 20,
+        "t_migration_y": 3,
+        "collected": true,
+        "already_archived": true,
+        "hndl_exposed": true,
+        "priority_score": 100,
+        "exposed_at_crqc_5y": true,
+        "exposed_at_crqc_10y": true,
+        "exposed_at_crqc_20y": true
+      },
+      {
+        "data_class": "board minutes / M&A material",
+        "t_confidentiality_y": 10,
+        "t_migration_y": 2,
+        "collected": true,
+        "already_archived": true,
+        "hndl_exposed": false,
+        "priority_score": 69,
+        "exposed_at_crqc_5y": true,
+        "exposed_at_crqc_10y": true,
+        "exposed_at_crqc_20y": false
+      },
+      {
+        "data_class": "energy infrastructure design",
+        "t_confidentiality_y": 25,
+        "t_migration_y": 5,
+        "collected": true,
+        "already_archived": true,
+        "hndl_exposed": true,
+        "priority_score": 100,
+        "exposed_at_crqc_5y": true,
+        "exposed_at_crqc_10y": true,
+        "exposed_at_crqc_20y": true
+      },
+      {
+        "data_class": "customer web/API traffic",
+        "t_confidentiality_y": 2,
+        "t_migration_y": 1,
+        "collected": true,
+        "already_archived": false,
+        "hndl_exposed": false,
+        "priority_score": 28,
+        "exposed_at_crqc_5y": false,
+        "exposed_at_crqc_10y": false,
+        "exposed_at_crqc_20y": false
+      },
+      {
+        "data_class": "internal marketing",
+        "t_confidentiality_y": 1,
+        "t_migration_y": 1,
+        "collected": false,
+        "already_archived": false,
+        "hndl_exposed": false,
+        "priority_score": 5,
+        "exposed_at_crqc_5y": false,
+        "exposed_at_crqc_10y": false,
+        "exposed_at_crqc_20y": false
+      }
+    ]
+  },
+  "generated_at": "2026-12-10T00:37:20Z"
+}

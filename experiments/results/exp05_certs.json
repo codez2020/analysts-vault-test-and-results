@@ -1,0 +1,27 @@
+{
+  "experiment": "exp05_cert_inventory",
+  "dataset": "400 real certificates in the system trust store",
+  "dataset_provenance": "REAL DATA: certificates under /etc/ssl/certs and /usr/share/ca-certificates on this host, parsed with the system openssl.",
+  "n_samples": 400,
+  "metrics": {
+    "signature_algorithms": {
+      "sha256WithRSAEncryption": 159,
+      "ecdsa-with-SHA384": 97,
+      "sha1WithRSAEncryption": 67,
+      "sha384WithRSAEncryption": 48,
+      "ecdsa-with-SHA256": 17,
+      "sha512WithRSAEncryption": 12
+    },
+    "key_sizes": {
+      "256": 10,
+      "384": 104,
+      "2048": 110,
+      "4096": 176
+    },
+    "n_pq_signed": 0,
+    "n_weak_or_legacy": 181
+  },
+  "notes": "the real population a PKI migration must re-issue",
+  "extra": {},
+  "generated_at": "2026-12-10T00:37:20Z"
+}

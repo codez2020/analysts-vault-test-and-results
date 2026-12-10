@@ -1,0 +1,212 @@
+{
+  "experiment": "exp04_firmware_real",
+  "dataset": "120 real binaries",
+  "dataset_provenance": "REAL DATA: ELF binaries and shared objects already on this host, used as goldens; synthetic implants written into in-memory copies.",
+  "n_samples": 300,
+  "metrics": {
+    "tp": 180,
+    "fp": 0,
+    "fn": 60,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571,
+    "fpr": 0.0,
+    "accuracy": 0.8
+  },
+  "notes": "replaces the paper's synthetic fixture, which was unrealistically clean",
+  "extra": {
+    "real_block_entropy": {
+      "n": 120,
+      "min": 2.5276,
+      "median": 4.4564,
+      "p95": 5.337,
+      "max": 5.9861,
+      "mean": 4.3291
+    },
+    "n_missed": 60,
+    "missed": [
+      {
+        "file": "/usr/bin/FileCheck-18",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 8,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/HTMLLinker",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/JxrDecApp",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/JxrEncApp",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/Mail",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 8,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/UnicodeNameMappingGenerator-18",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/Xwayland",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 8,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/[",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 6,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/aapt",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/aapt2",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/addr2line",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affcat",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affcompare",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affconvert",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affcopy",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affcrypto",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affdiskprint",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affinfo",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affrecover",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      },
+      {
+        "file": "/usr/bin/affsegment",
+        "case": "small_tail_patch",
+        "label": 1,
+        "verdict": "suspicious",
+        "byte_delta": 7,
+        "new_hi_blocks": 0,
+        "in_boot": false
+      }
+    ]
+  },
+  "generated_at": "2026-12-10T00:36:49Z"
+}

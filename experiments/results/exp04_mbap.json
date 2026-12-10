@@ -1,0 +1,35 @@
+{
+  "experiment": "exp04_mbap_validation",
+  "dataset": "5000 random frames + truncation/property suite",
+  "dataset_provenance": "PROPERTY-BASED on generated frames; no live OT traffic was touched and no industrial device was contacted.",
+  "n_samples": 5000,
+  "metrics": {
+    "total_failures": 0,
+    "cases": [
+      {
+        "test": "round_trip_5000_random_frames",
+        "pass": 5000,
+        "fail": 0
+      },
+      {
+        "test": "truncation_rejected_len_0_to_7",
+        "pass": 8,
+        "fail": 0
+      },
+      {
+        "test": "nonzero_protocol_id_detected",
+        "pass": 1,
+        "fail": 0
+      },
+      {
+        "test": "pymodbus_cross_check",
+        "pass": null,
+        "fail": null,
+        "note": "pyModbus not_installed; property suite used instead"
+      }
+    ]
+  },
+  "notes": "validates the hand-written MBAP parser",
+  "extra": {},
+  "generated_at": "2026-12-10T00:36:49Z"
+}

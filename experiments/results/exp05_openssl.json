@@ -1,0 +1,50 @@
+{
+  "experiment": "exp05_openssl_probe",
+  "dataset": "OpenSSL 3.5.6 7 Apr 2026 (Library: OpenSSL 3.5.6 7 Apr 2026)",
+  "dataset_provenance": "REAL DATA: the system openssl binary on this host, probed directly.",
+  "n_samples": 140,
+  "metrics": {
+    "version": "OpenSSL 3.5.6 7 Apr 2026 (Library: OpenSSL 3.5.6 7 Apr 2026)",
+    "n_ciphers": 140,
+    "n_curves": 32,
+    "n_digest_algorithms": 85,
+    "kem_algorithms_option_supported": true,
+    "kem_stderr": "",
+    "pq_support": [
+      {
+        "algorithm": "ML-KEM (FIPS 203)",
+        "supported": true
+      },
+      {
+        "algorithm": "ML-DSA (FIPS 204)",
+        "supported": true
+      },
+      {
+        "algorithm": "SLH-DSA (FIPS 205)",
+        "supported": true
+      },
+      {
+        "algorithm": "X25519MLKEM768 (hybrid)",
+        "supported": true
+      },
+      {
+        "algorithm": "kyber (legacy name)",
+        "supported": false
+      },
+      {
+        "algorithm": "dilithium (legacy name)",
+        "supported": false
+      },
+      {
+        "algorithm": "sntrup761 (SSH PQ KEX)",
+        "supported": false
+      }
+    ],
+    "n_pq_supported": 4,
+    "weak_ciphers_present": [],
+    "n_sig_algorithms": 173
+  },
+  "notes": "measures actual ML-KEM availability rather than asserting it",
+  "extra": {},
+  "generated_at": "2026-12-10T00:37:20Z"
+}

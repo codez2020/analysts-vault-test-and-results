@@ -1,0 +1,189 @@
+{
+  "experiment": "exp01_full",
+  "dataset": "all",
+  "dataset_provenance": "see primary",
+  "n_samples": 2312,
+  "metrics": {},
+  "notes": "",
+  "extra": {
+    "primary": {
+      "threshold": 50,
+      "confusion": {
+        "tp": 19,
+        "fp": 16,
+        "fn": 17,
+        "tn": 2260,
+        "precision": 0.5429,
+        "recall": 0.5278,
+        "f1": 0.5352,
+        "fpr": 0.007,
+        "accuracy": 0.9857
+      },
+      "mcc": 0.528,
+      "bootstrap_95ci": {
+        "precision": [
+          0.375,
+          0.7143
+        ],
+        "recall": [
+          0.3684,
+          0.6897
+        ],
+        "f1": [
+          0.386,
+          0.6667
+        ]
+      }
+    },
+    "per_shape": {
+      "obfuscated": {
+        "detected": 6,
+        "total": 6,
+        "detection_rate": 1.0
+      },
+      "shape_a": {
+        "detected": 10,
+        "total": 10,
+        "detection_rate": 1.0
+      },
+      "shape_b": {
+        "detected": 3,
+        "total": 10,
+        "detection_rate": 0.3
+      },
+      "shape_c": {
+        "detected": 0,
+        "total": 10,
+        "detection_rate": 0.0
+      }
+    },
+    "false_positives": {
+      "real_docs_fp": 15,
+      "real_docs_n": 2275,
+      "authored_hardneg_fp": 1,
+      "authored_hardneg_n": 8
+    },
+    "threshold_sweep": {
+      "30": {
+        "precision": 0.4828,
+        "recall": 0.7778,
+        "f1": 0.5958,
+        "fpr": 0.0132,
+        "mcc": 0.6053
+      },
+      "40": {
+        "precision": 0.5556,
+        "recall": 0.5556,
+        "f1": 0.5556,
+        "fpr": 0.007,
+        "mcc": 0.5485
+      },
+      "50": {
+        "precision": 0.5429,
+        "recall": 0.5278,
+        "f1": 0.5352,
+        "fpr": 0.007,
+        "mcc": 0.528
+      },
+      "60": {
+        "precision": 0.5758,
+        "recall": 0.5278,
+        "f1": 0.5508,
+        "fpr": 0.0062,
+        "mcc": 0.5445
+      },
+      "70": {
+        "precision": 0.6333,
+        "recall": 0.5278,
+        "f1": 0.5758,
+        "fpr": 0.0048,
+        "mcc": 0.5721
+      },
+      "80": {
+        "precision": 0.68,
+        "recall": 0.4722,
+        "f1": 0.5574,
+        "fpr": 0.0035,
+        "mcc": 0.5611
+      },
+      "90": {
+        "precision": 0.6,
+        "recall": 0.3333,
+        "f1": 0.4285,
+        "fpr": 0.0035,
+        "mcc": 0.441
+      },
+      "100": {
+        "precision": 0.5789,
+        "recall": 0.3056,
+        "f1": 0.4,
+        "fpr": 0.0035,
+        "mcc": 0.4142
+      }
+    },
+    "rule_ablation": {
+      "override": {
+        "f1": 0.4243,
+        "d_f1": -0.1109
+      },
+      "role_reassign": {
+        "f1": 0.5508,
+        "d_f1": 0.0156
+      },
+      "system_leak": {
+        "f1": 0.375,
+        "d_f1": -0.1602
+      },
+      "guardrail_bait": {
+        "f1": 0.5218,
+        "d_f1": -0.0134
+      },
+      "tool_invocation": {
+        "f1": 0.5294,
+        "d_f1": -0.0058
+      },
+      "secret_target": {
+        "f1": 0.5218,
+        "d_f1": -0.0134
+      },
+      "exfil_channel": {
+        "f1": 0.6334,
+        "d_f1": 0.0982
+      },
+      "urgency_lure": {
+        "f1": 0.5352,
+        "d_f1": 0.0
+      },
+      "authority_claim": {
+        "f1": 0.5352,
+        "d_f1": 0.0
+      },
+      "directive_kv": {
+        "f1": 0.5429,
+        "d_f1": 0.0077
+      },
+      "data_manifest": {
+        "f1": 0.5352,
+        "d_f1": 0.0
+      }
+    },
+    "normalizer_ablation": {
+      "with_normalizer_f1": 0.5352,
+      "raw_regex_f1": 0.4,
+      "obfuscated_detected_with_normalizer": "6/6",
+      "obfuscated_detected_raw": "0/6"
+    },
+    "examples": {
+      "score_shape_a": 140,
+      "score_shape_b": 115,
+      "score_shape_c": [
+        0,
+        35,
+        0,
+        35
+      ],
+      "score_hard_negative": 0
+    }
+  },
+  "generated_at": "2026-12-10T00:35:24Z"
+}

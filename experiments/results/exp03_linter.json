@@ -1,0 +1,104 @@
+{
+  "experiment": "exp03_iac_linter",
+  "dataset": "12 authored CI/IaC files",
+  "dataset_provenance": "AUTHORED corpus with per-file ground truth. No real workflow repository was available on this host.",
+  "n_samples": 12,
+  "metrics": {
+    "confusion": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "accuracy": 1.0
+    },
+    "mcc": 1.0
+  },
+  "notes": "rule-level precision/recall",
+  "extra": {
+    "per_file": [
+      {
+        "id": "pr_target.yml",
+        "label": 1,
+        "rules": [
+          "PR_TARGET_CHECKOUT",
+          "UNPINNED_ACTION"
+        ]
+      },
+      {
+        "id": "unpinned.yml",
+        "label": 1,
+        "rules": [
+          "UNPINNED_ACTION",
+          "UNPINNED_ACTION",
+          "UNPINNED_ACTION"
+        ]
+      },
+      {
+        "id": "curlsh.yml",
+        "label": 1,
+        "rules": [
+          "CURL_PIPE_SHELL",
+          "CURL_PIPE_SHELL"
+        ]
+      },
+      {
+        "id": "selfhosted.yml",
+        "label": 1,
+        "rules": [
+          "SELF_HOSTED_PR"
+        ]
+      },
+      {
+        "id": "trace.yml",
+        "label": 1,
+        "rules": [
+          "SHELL_TRACE"
+        ]
+      },
+      {
+        "id": "admin.json",
+        "label": 1,
+        "rules": [
+          "ADMIN_WILDCARD"
+        ]
+      },
+      {
+        "id": "passrole.json",
+        "label": 1,
+        "rules": [
+          "PASSROLE"
+        ]
+      },
+      {
+        "id": "good_pinned.yml",
+        "label": 0,
+        "rules": []
+      },
+      {
+        "id": "good_workflow.yml",
+        "label": 0,
+        "rules": []
+      },
+      {
+        "id": "scoped.json",
+        "label": 0,
+        "rules": []
+      },
+      {
+        "id": "good_selfhosted.yml",
+        "label": 0,
+        "rules": []
+      },
+      {
+        "id": "not_a_workflow.yml",
+        "label": 0,
+        "rules": []
+      }
+    ]
+  },
+  "generated_at": "2026-12-10T00:36:40Z"
+}

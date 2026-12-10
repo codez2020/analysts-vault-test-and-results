@@ -1,0 +1,46 @@
+{
+  "experiment": "exp03_iam_census",
+  "dataset": "synthetic estate: 2000 users / 40 deploy / 1500 workload / 8000 keys / 400 legacy SA",
+  "dataset_provenance": "SYNTHETIC population with documented generation parameters (exp03/evaluate.py make_estate, seed=7). NOT a measurement of any real cloud tenancy.",
+  "n_samples": 11940,
+  "metrics": {
+    "n_total": 11940,
+    "n_human": 2000,
+    "n_nhi": 9940,
+    "nhi_to_human_ratio": 4.97,
+    "n_admins": 25,
+    "n_orphans": 5547,
+    "pct_orphaned": 46.46,
+    "n_no_expiry": 11940,
+    "pct_no_expiry": 100.0,
+    "n_escalators": 481,
+    "pct_escalators": 4.028,
+    "escalators_by_type": {
+      "service-account": 419,
+      "user": 62
+    },
+    "escalating_actions": {
+      "sts:AssumeRole": 400,
+      "iam:PassRole": 81
+    }
+  },
+  "notes": "NHI sprawl and escalation-primitive rates on a plausible population",
+  "extra": {
+    "reachability": {
+      "n_deploy_roles": 440,
+      "n_deploy_with_passrole": 19,
+      "n_admins": 25,
+      "n_deploy_reaching_admin_2hop": 19,
+      "pct_deploy_reaching_admin": 4.3
+    },
+    "generation_parameters": {
+      "humans": 2000,
+      "deploy_roles": 40,
+      "workload_roles": 1500,
+      "static_keys": 8000,
+      "legacy_service_accounts": 400,
+      "seed": 7
+    }
+  },
+  "generated_at": "2026-12-10T00:36:40Z"
+}

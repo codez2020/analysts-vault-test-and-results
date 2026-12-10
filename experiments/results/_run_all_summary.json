@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T00:37:20Z",
+  "python": "3.13.5",
+  "experiments": [
+    {
+      "experiment": "exp01",
+      "script": "exp01/evaluate.py",
+      "description": "Prompt-injection scanner: precision/recall by injection shape",
+      "ok": true,
+      "seconds": 16.9
+    },
+    {
+      "experiment": "exp02a",
+      "script": "exp02/entropy_real.py",
+      "description": "Real-file entropy: does a threshold separate ciphertext?",
+      "ok": true,
+      "seconds": 29.2
+    },
+    {
+      "experiment": "exp02b",
+      "script": "exp02/detector_eval.py",
+      "description": "Pre-encryption detector: naive rule vs fixed rule",
+      "ok": true,
+      "seconds": 12.2
+    },
+    {
+      "experiment": "exp03",
+      "script": "exp03/evaluate.py",
+      "description": "Real secret scan + IAM census + IaC linter",
+      "ok": true,
+      "seconds": 33.9
+    },
+    {
+      "experiment": "exp04",
+      "script": "exp04/evaluate.py",
+      "description": "MBAP parser, firmware entropy on real binaries, Modbus detection",
+      "ok": true,
+      "seconds": 9.2
+    },
+    {
+      "experiment": "exp05",
+      "script": "exp05/evaluate.py",
+      "description": "OpenSSL capability, real cert inventory, code inventory, HNDL",
+      "ok": true,
+      "seconds": 30.6
+    }
+  ]
+}

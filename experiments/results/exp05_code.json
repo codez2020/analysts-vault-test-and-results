@@ -1,0 +1,25 @@
+{
+  "experiment": "exp05_code_inventory",
+  "dataset": "10313 real source files",
+  "dataset_provenance": "REAL DATA: Python standard library and installed packages on this host.",
+  "n_samples": 10313,
+  "metrics": {
+    "weak_hash": 41,
+    "rsa_reference": 17,
+    "ecdsa_reference": 6,
+    "hardcoded_curve": 8,
+    "static_rsa_kex": 2
+  },
+  "notes": "hard-coded curve count is the migration's leading indicator",
+  "extra": {
+    "files_with_hardcoded_curve": 2,
+    "files_with_mlkem": 0,
+    "files_with_keyboard_layout_collision": 0,
+    "collision_examples": [],
+    "examples": [
+      "/usr/lib/python3/dist-packages/cryptography/hazmat/primitives/asymmetric/ec.py",
+      "/usr/lib/python3/dist-packages/cryptography/hazmat/primitives/serialization/ssh.py"
+    ]
+  },
+  "generated_at": "2026-12-10T00:37:20Z"
+}
