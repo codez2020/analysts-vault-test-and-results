@@ -6,7 +6,7 @@ runnable Python in every single paper.
 
 | # | Whitepaper | Core Enigma | Difficulty |
 |---|------------|-------------|-----------|
-| 01 | [The Trojan Horse in the Chat Window](01-Indirect-Prompt-Injection-Agentic-AI.md) | Indirect prompt injection & agent tool-abuse | Hard |
+| 01 | [The Trojan Horse in the Chat Window](whitepapers/01-indirect-prompt-injection/01-Indirect-Prompt-Injection-Agentic-AI.md) | Indirect prompt injection & agent tool-abuse | Hard |
 | 02 | [Ransomware's Second Act](02-Ransomware-RaaS-Supply-Chain.md) | RaaS, triple extortion, eBPF/fileless, supply-chain blast radius | Hard |
 | 03 | [Identities That Nobody Hired](03-Cloud-IAM-NHI-Supply-Chain.md) | Non-human identity sprawl, CI/CD artifact poisoning, IAM privesc | Hard |
 | 04 | [The Ghost in the Firmware](04-OT-ICS-Firmware-Implants.md) | OT firmware implants, safety-vs-availability, IT/OT ransomware | Expert |
